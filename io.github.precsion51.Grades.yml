@@ -76,9 +76,3 @@ modules:
         path: blood-pkg-cache.tar.gz
       - type: file
         path: wgpu-clang
-      - type: file
-        path: io.github.precsion51.Grades.desktop
-      - type: file
-        path: io.github.precsion51.Grades.metainfo.xml
-      - type: file
-        path: io.github.precsion51.Grades.svg
